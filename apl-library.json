@@ -1,20 +1,20 @@
 {
-  "name": "georgeinn",
-  "package": "georgeinn",
-  "version": "1.0.0",
-  "title": "مكتبة georgeinn — مكتبة math_lib للغة APL للغة APL",
-  "description": "مكتبة math_lib للغة APL. كلمات عربية للغة APL تلف حزمة math_lib.",
-  "entry": "georgeinn_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "georgeinn"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "georgeinn"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-georgeinn"
+ "name": "georgeinn",
+ "package": "georgeinn",
+ "version": "1.0.0",
+ "title": "مكتبة georgeinn للغة APL",
+ "description": "مكتبة math_lib للغة APL. كلمات عربية للغة APL تلف حزمة math_lib.",
+ "entry": "georgeinn_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "georgeinn"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "georgeinn"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-georgeinn"
 }

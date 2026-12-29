@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة georgeinn للغة APL
 
 مكتبة math_lib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `math_lib`.
